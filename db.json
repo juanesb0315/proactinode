@@ -1,0 +1,64 @@
+{
+  "p_ww2": [
+    {
+      "id": 1,
+      "nombre": "Ana Pérez",
+      "pais": "Colombia",
+      "rol": "Ingeniera"
+    },
+    {
+      "id": 2,
+      "nombre": "Sofía García",
+      "pais": "Estados Unidos",
+      "rol": "Presidenta"
+    },
+    {
+      "id": 3,
+      "nombre": "María López",
+      "pais": "Unión Soviética",
+      "rol": "Líder"
+    },
+    {
+      "id": 4,
+      "nombre": "Laura Fernández",
+      "pais": "Francia",
+      "rol": "Delegada"
+    },
+    {
+      "id": 5,
+      "nombre": "Valeria Martínez",
+      "pais": "Estados Unidos",
+      "rol": "General"
+    },
+    {
+      "id": 6,
+      "nombre": "Isabel Sánchez",
+      "pais": "Reino Unido",
+      "rol": "Criptógrafa"
+    },
+    {
+      "id": 7,
+      "nombre": "Daniela Torres",
+      "pais": "Alemania",
+      "rol": "Mariscal"
+    },
+    {
+      "id": 8,
+      "nombre": "Camila Ramírez",
+      "pais": "Imperio del Japón",
+      "rol": "Primera Ministra"
+    },
+    {
+      "id": 9,
+      "nombre": "Paula Jiménez",
+      "pais": "Reino Unido",
+      "rol": "Mariscal"
+    },
+    {
+      "id": 10,
+      "nombre": "Natalia Gómez",
+      "pais": "Unión Soviética",
+      "rol": "Mariscal"
+    }
+  ]
+}
